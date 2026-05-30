@@ -1,0 +1,11 @@
+bin/
+obj/
+.idea/
+*.sln.iml
+*.csproj.iml
+*.user
+*.suo
+*.log
+TestResults/
+.DS_Store
+Thumbs.db
